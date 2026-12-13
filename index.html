@@ -18,22 +18,30 @@
             }
             .news-scroll:focus-visible { outline: 2px solid #17a2b8; }
             .experience-list { list-style: none; padding-left: 40px; }
-            .experience-item { padding: 10px 0; }
-            .experience-item + .experience-item { border-top: 1px solid #e9ecef; }
-            .experience-title {
-                display: flex;
-                align-items: center;
-                justify-content: space-between;
-                gap: 16px;
-                margin-bottom: 4px;
+            .experience-item {
+                position: relative;
+                padding: 6px 80px 6px 0;
+                min-height: 76px;
+                line-height: 1.4;
             }
+            .experience-item + .experience-item { border-top: none; }
+            .experience-title { display: block; margin-bottom: 2px; }
             .company-logo {
-                width: 48px;
-                height: 48px;
+                position: absolute;
+                top: 6px;
+                right: 0;
+                width: 64px;
+                height: 64px;
                 object-fit: contain;
-                flex-shrink: 0;
                 border-radius: 4px;
             }
+            .publication-list { color: #444444; }
+            .publication-title { color: #336699; font-size: 20px; font-weight: 600; }
+            .publication-title:hover, .publication-title:focus { color: #174a7e; text-decoration: underline; }
+            .publication-venue { color: #000000; }
+            .publication-preprint { color: #666666; }
+            .research-interests { font-family: inherit; font-size: 1.25rem; font-weight: 400; line-height: 1.5; margin: 12px 0; color: inherit; }
+            .research-interests strong { font-weight: 700; color: inherit; }
         </style>
     </head>
 
@@ -52,9 +60,10 @@
 
 						<br>
 
-						<b>Research interests:</b> My research interests include Natural Language Processing (LLM reasoning, knowledge distillation), and Machine Learning.
-
-						<br/>
+						</p>
+                        <div class="research-interests">
+                            <strong>Research Interests:</strong> My research focuses on <strong>Natural Language Processing</strong> and <strong>Machine Learning</strong>, particularly <strong>LLM reasoning</strong>, <strong>knowledge distillation</strong>, <strong>LLM post-training</strong>, and <strong>agentic AI</strong>.
+                        </div>
 						
 						<!-- 2027 JOB MARKET -->
                         <p>
@@ -73,7 +82,6 @@
 							<a href="https://www.linkedin.com/in/zhuochunli/" target="_blank" class="btn btn-outline-info">LinkedIn</a>
 							<a href="https://scholar.google.com/citations?user=YfTVPHkAAAAJ&hl=en&oi=ao" target="_blank" class="btn btn-outline-info">Google Scholar</a>
 						</center>
-					</p>
                 </div>
             </div>
 
@@ -108,30 +116,30 @@
             <!-- Publications -->
 			<hr>
 			<h2>Selected Publications</h2>
-			<ul>
-				<span style="font-size:20px"><a target="_blank" style="color:black;" href="https://arxiv.org/pdf/2608.19741">One Success Isn't Reliability: Thinkingbox, a Sandbox and Benchmark for Agents in Stateful Business Workflows</a></span><br/>
+			<ul class="publication-list">
+				<span><a target="_blank" class="publication-title" href="https://arxiv.org/pdf/2608.19741">One Success Isn't Reliability: Thinkingbox, a Sandbox and Benchmark for Agents in Stateful Business Workflows</a></span><br/>
                 <b>Zhuochun Li</b>, Youngmin Ko, Ali Keramati, Nicola Ferri, Susana Palmaz Lopez Pelaez, Liang-Chun Tsai, Yuepeng Wang, Mirco Milletari, Tuhin Kundu, Vadim Smolyakov, Kjartan Olafsson, Tommy Guy <br/>
-                <i>Arxiv, <b>Submitted to ICLR 2027</b></i> <br/><br>
+                <i class="publication-preprint">Arxiv, <b>Submitted to ICLR 2027</b></i> <br/><br>
 
-				<span style="font-size:20px"><a target="_blank" style="color:black;" href="https://arxiv.org/pdf/2608.26550">SPEAR: Distilling Domain-Adaptive Reasoning Skeletons via Sequential Symbolic Alignment in Reinforcement Learning</a></span><br/>
+				<span><a target="_blank" class="publication-title" href="https://arxiv.org/pdf/2608.26550">SPEAR: Distilling Domain-Adaptive Reasoning Skeletons via Sequential Symbolic Alignment in Reinforcement Learning</a></span><br/>
                 <b>Zhuochun Li</b>, Yuelyu Ji, Yiming Zeng, Daqing He <br/>
-                <i>Arxiv, <b>Submitted to NAACL 2027</b></i> <br/><br>
+                <i class="publication-preprint">Arxiv, <b>Submitted to NAACL 2027</b></i> <br/><br>
 				
-				<span style="font-size:20px"><a target="_blank" style="color:black;" href="https://arxiv.org/pdf/2601.22588">Rethinking LLM-as-a-Judge: Representation-as-a-Judge with Small Language Models via Semantic Capacity Asymmetry</a></span><br/>
+				<span><a target="_blank" class="publication-title" href="https://arxiv.org/pdf/2601.22588">Rethinking LLM-as-a-Judge: Representation-as-a-Judge with Small Language Models via Semantic Capacity Asymmetry</a></span><br/>
                 <b>Zhuochun Li</b>, Yong Zhang, Ming Li, Yuelyu Ji, Yiming Zeng, Ning Cheng, Yun Zhu, Yanmeng Wang, Shaojun Wang, Jing Xiao, Daqing He <br/>
-                <i><b>ICLR 2026</b></i> <br/><br>
+                <i class="publication-venue"><b>ICLR 2026</b></i> <br/><br>
 				
-				<span style="font-size:20px"><a target="_blank" style="color:black;" href="https://aclanthology.org/2025.emnlp-main.1019/">Think Globally, Group Locally: Evaluating LLMs Using Multi-Lingual Word Grouping Games</a></span><br/>
+				<span><a target="_blank" class="publication-title" href="https://aclanthology.org/2025.emnlp-main.1019/">Think Globally, Group Locally: Evaluating LLMs Using Multi-Lingual Word Grouping Games</a></span><br/>
                 César Guerra-Solano, <b>Zhuochun Li</b>, Xiang Lorraine Li<br/>
-                <i><b>EMNLP 2025 Main Conference</b></i> <br/><br>
+                <i class="publication-venue"><b>EMNLP 2025 Main Conference</b></i> <br/><br>
 
-                <span style="font-size:20px"><a target="_blank" style="color:black;" href="https://aclanthology.org/2025.findings-acl.217/">Learning from Committee: Reasoning Distillation from a Mixture of Teachers with Peer-Review</a></span><br/>
+                <span><a target="_blank" class="publication-title" href="https://aclanthology.org/2025.findings-acl.217/">Learning from Committee: Reasoning Distillation from a Mixture of Teachers with Peer-Review</a></span><br/>
                 <b>Zhuochun Li</b>, Yuelyu Ji, Rui Meng, Daqing He<br/>
-                <i><b>ACL 2025 Findings</b></i> <br/><br>
+                <i class="publication-venue"><b>ACL 2025 Findings</b></i> <br/><br>
         
-                <span style="font-size:20px"><a target="_blank" style="color:black;" href="https://dl.acm.org/doi/10.1145/3726302.3730070">Reason-to-Rank: Distilling Direct and Comparative Reasoning from Large Language Models for Document Reranking</a></span><br/>
+                <span><a target="_blank" class="publication-title" href="https://dl.acm.org/doi/10.1145/3726302.3730070">Reason-to-Rank: Distilling Direct and Comparative Reasoning from Large Language Models for Document Reranking</a></span><br/>
                 Yuelyu Ji, <b>Zhuochun Li</b>, Rui Meng, Daqing He<br/>
-                <i><b>SIGIR 2025</b></i> <br/><br>
+                <i class="publication-venue"><b>SIGIR 2025</b></i> <br/><br>
      
     			<!--<span style="font-size:20px"><a target="_blank" style="color:black;" href="https://arxiv.org/abs/2410.05180">Mitigating the Risk of Health Inequity Exacerbated by Large Language Models</a></span><br/>-->
     			<!--Yuelyu Ji, Wenhe Ma, Sonish Sivarajkumar, Hang Zhang, Eugene Mathew Sadhu,  <b>Zhuochun Li</b>, Xizhi Wu, Shyam Visweswaran, Yanshan Wang<br/>-->
@@ -139,9 +147,9 @@
     			<!--<a target="_blank" href="https://arxiv.org/pdf/2410.05180v2" class="btn-sm btn-primary">Paper</a>-->
     			<!--<br>-->
 				
-              <span style="font-size:20px"><a target="_blank" style="color:black;" href="https://aclanthology.org/2024.bionlp-1.75/">RAG-RLRC-LaySum at BioLaySumm: Integrating Retrieval-Augmented Generation and Readability Control for Layman Summarization of Biomedical Texts</a></span><br/>
+              <span><a target="_blank" class="publication-title" href="https://aclanthology.org/2024.bionlp-1.75/">RAG-RLRC-LaySum at BioLaySumm: Integrating Retrieval-Augmented Generation and Readability Control for Layman Summarization of Biomedical Texts</a></span><br/>
 				Yuelyu Ji, <b>Zhuochun Li</b>, Rui Meng, Sonish Sivarajkumar, Yanshan Wang, Zeshui Yu, Hui Ji, Yushui Han, Hanyu Zeng, Daqing He<br/>
-				<i>2024 Proceedings of the 23rd Workshop on Biomedical Natural Language Processing (BioNLP Workshop of ACL 2024)</i> <br/>
+				<i class="publication-venue">2024 Proceedings of the 23rd Workshop on Biomedical Natural Language Processing (BioNLP Workshop of ACL 2024)</i> <br/>
 				<!--<a target="_blank" href="https://aclanthology.org/2024.bionlp-1.75/" class="btn-sm btn-primary">Paper</a>-->
 				<br>
 				
@@ -151,9 +159,9 @@
 				<!--<a target="_blank" href="https://arxiv.org/abs/2404.08674" class="btn-sm btn-primary">Paper</a>-->
 				<!--<br>-->
 				
-                  <span style="font-size:20px"><a target="_blank" style="color:black;" href="https://ieeexplore.ieee.org/abstract/document/10313362">SiaKey: A Method for Improving Few-shot Learning with Clinical Domain Information</a></span><br/>
+                  <span><a target="_blank" class="publication-title" href="https://ieeexplore.ieee.org/abstract/document/10313362">SiaKey: A Method for Improving Few-shot Learning with Clinical Domain Information</a></span><br/>
 				<b>Zhuochun Li</b>, Khushboo Thaker, Daqing He<br/>
-				<i>2023 IEEE-International Conference on Biomedical and Health Informatics(BHI 2023)</i> <br/>
+				<i class="publication-venue">2023 IEEE-International Conference on Biomedical and Health Informatics(BHI 2023)</i> <br/>
 				<!--<a target="_blank" href="https://ieeexplore.ieee.org/abstract/document/10313362" class="btn-sm btn-primary">Paper</a>
 				<a target="_blank" href="https://github.com/zhuochunli/Siakey_paper/blob/0c4b9bc85dd7adb44aa373cf8efbdcc4bcffa38c/drug_5_key(both)%2Btitle%2Btext.ipynb" class="btn-sm btn-primary">Code</a>-->
 				<br>
@@ -165,9 +173,9 @@
 				<!--<a target="_blank" href="files/EACL_2023_Proceedings_draft.pdf" class="btn-sm btn-primary">Submitted Draft</a>-->
 				<!--<br>-->
 				
-                <span style="font-size:20px"><a target="_blank" style="color:black;" href="https://ieeexplore.ieee.org/abstract/document/10045367">Domestic Violence Crisis Recognition Method based on Bi-LSTM+Attention</a></span><br/>
+                <span><a target="_blank" class="publication-title" href="https://ieeexplore.ieee.org/abstract/document/10045367">Domestic Violence Crisis Recognition Method based on Bi-LSTM+Attention</a></span><br/>
 				<b>Zhuochun Li</b>, Zhixiao Wang, Wenyao Yan, Min Huang, Qinyuan Fan, Xin Wang<br/>
-				<i>2022 IEEE 8th Annual International Conference on Network and Information Systems for Computers (ICNISC 2022)</i> <br/>
+				<i class="publication-venue">2022 IEEE 8th Annual International Conference on Network and Information Systems for Computers (ICNISC 2022)</i> <br/>
 				<!--<a target="_blank" href="https://ieeexplore.ieee.org/abstract/document/10045367" class="btn-sm btn-primary">Paper</a>
 				<a target="_blank" href="https://github.com/zhuochunli/Domestic-Violence-identification-model" class="btn-sm btn-primary">Code</a> -->
 				
