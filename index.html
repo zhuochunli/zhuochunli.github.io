@@ -7,6 +7,34 @@
 		<title>Zhuochun Li</title>
         <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
 		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    
+        <style>
+            .news-scroll {
+                max-height: 220px;
+                overflow-y: auto;
+                padding-right: 16px;
+                scrollbar-width: thin;
+                scrollbar-color: #b8b8b8 #f4f4f4;
+            }
+            .news-scroll:focus-visible { outline: 2px solid #17a2b8; }
+            .experience-list { list-style: none; padding-left: 40px; }
+            .experience-item { padding: 10px 0; }
+            .experience-item + .experience-item { border-top: 1px solid #e9ecef; }
+            .experience-title {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 16px;
+                margin-bottom: 4px;
+            }
+            .company-logo {
+                width: 48px;
+                height: 48px;
+                object-fit: contain;
+                flex-shrink: 0;
+                border-radius: 4px;
+            }
+        </style>
     </head>
 
     <body>
@@ -54,7 +82,7 @@
             
 	        <hr>
             <h2>News: &#127879</h2>
-            <font size=4>
+            <div class="news-scroll" tabindex="0" role="region" aria-label="News updates" style="font-size: 18px;">
         	<ul>
         	<b>October 2026 [Exam]</b> I passed my PhD dissertation proposal defense and became a PhD candidate (ABD)! 🎉
     		<br>
@@ -74,7 +102,7 @@
         		<br>
         		<b>March 2025 [Exam]</b> I am happy to be informed that I passed my PhD Preliminary Exam. &#127891
             </ul>
-            </font>
+            </div>
             
             
             <!-- Publications -->
@@ -195,35 +223,55 @@
             <!-- Industry Experience -->
 	        <hr>
             <h2>Industry Experience</h2>
-        	<ul>
-				<b>[May 2026 – Jul 2026] Applied Scientist Intern, Microsoft</b><br>
-                Manager: Tommy Guy, Dong Lei <br>
+        	<ul class="experience-list">
+				<li class="experience-item">
+                    <div class="experience-title">
+                        <b>[May 2026 – Jul 2026] Applied Scientist Intern, Microsoft</b>
+                        <img class="company-logo" src="images/microsoft_logo.jpeg" alt="Microsoft logo">
+                    </div>
+                    Manager: Tommy Guy, Dong Lei <br>
 				Research on training and evaluation of multi-turn long-horizon agents in Copilot Studio. <br>
 				Integrated the agent sandbox, Thinkingbox, with VERL frameworks to improve agent RL. <br>
 				Open-sourced the business agent benchmark: Thinkingbox-bench, and established leaderboards on LLMs.
-				<br>
-        	    <b>[Sep 2025 – Dec 2025] Applied Scientist Intern, Amazon</b><br>
-                Mentor: Anish Acharya, Manager: Ed Vul <br>
+                </li>
+                <li class="experience-item">
+                    <div class="experience-title">
+                        <b>[Sep 2025 – Dec 2025] Applied Scientist Intern, Amazon</b>
+                        <img class="company-logo" src="images/amazon_web_services_logo.jpeg" alt="Amazon logo">
+                    </div>
+                    Mentor: Anish Acharya, Manager: Ed Vul <br>
 				Research with projects of evaluation and optimization of LLM agents. <br>
 				Improved natural language optimization of LLMs on the GEPA framework and Amazon Bedrock platform. <br>
 				Implemented prompt learning rate and token usage controls to optimize training efficiency and cost.
-				<br>
-        	    <b>[May 2025 – Aug 2025] Research Intern, Ping An Technology</b> <br>
-				Explored LLM Probing on reference-free evaluation tasks. <br>
+                </li>
+                <li class="experience-item">
+                    <div class="experience-title">
+                        <b>[May 2025 – Aug 2025] Research Intern, Ping An Technology</b>
+                        <img class="company-logo" src="images/ping_an_technology_logo.jpeg" alt="Ping An Technology logo">
+                    </div>
+                    Explored LLM Probing on reference-free evaluation tasks. <br>
 				Extracted small LMs internal layer representations evaluation across 5 aspects on reasoning question and answer pairs. <br>
 				Published ICLR 2026: "Rethinking LLM-as-a-Judge: Representation-as-a-Judge with Small Language Models via Semantic Capacity Asymmetry".
-        		<br>
-        		<b>[May 2022 – Aug 2022] Machine Learning Engineer Intern, MEDA AI</b> <br>
-                Improved the text-to-speech(TTS) model based on Tactron and trained it to 10M steps on AWS server. <br>
+                </li>
+                <li class="experience-item">
+                    <div class="experience-title">
+                        <b>[May 2022 – Aug 2022] Machine Learning Engineer Intern, MEDA AI</b>
+                        <img class="company-logo" src="images/meda_logo.jpeg" alt="MEDA AI logo">
+                    </div>
+                    Improved the text-to-speech(TTS) model based on Tactron and trained it to 10M steps on AWS server. <br>
 				Assisted constructed 3D character models and 40 facial attributes classification tasks on dataset CelebA.
-        		<br>
-        		<b>[May 2021 – Aug 2021] Software Engineering Intern, Pactera Technology</b> <br>
-                Design and development of Intelligent Customer Service System. <br>
+                </li>
+                <li class="experience-item">
+                    <div class="experience-title">
+                        <b>[May 2021 – Aug 2021] Software Engineering Intern, Pactera Technology</b>
+                        <img class="company-logo" src="images/pacteraedge_logo.jpeg" alt="Pactera Technology logo">
+                    </div>
+                    Design and development of Intelligent Customer Service System. <br>
 				Conducted surveys with over 100 customers, assisted designing database E-R model containing 34 tables. <br>
 				Developed online semantic analysis system using Baidu voice recognition API with 80% code coverage.
-                
-            </ul>
-            
+                </li>
+                </ul>
+
             <!-- Others -->
 	        <hr>
             <h2>Others</h2>
@@ -236,7 +284,7 @@
 			<hr>
 
 	<!-- Update time -->
-	Updated on Sep 2026 <br><br>
+	Updated on Dec 2026 <br><br>
 		
 	<div style="display: flex; align-items: center; gap: 50px; padding: 10px;">
 	<!-- Visitor Count -->
